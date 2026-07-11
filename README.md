@@ -1,98 +1,74 @@
-# vinext-starter
+# Portfólio — Jainel Santana
 
-A clean full-stack starter running on
-[vinext](https://github.com/cloudflare/vinext), with optional Cloudflare D1 and
-Drizzle support.
+Página pessoal estática, responsiva e acessível, criada com HTML5, CSS3 e JavaScript puro. O projeto não usa frameworks, backend, banco de dados, gerenciador de pacotes ou etapa de build.
 
-## Prerequisites
+## Estrutura
 
-- Node.js `>=22.13.0`
+```text
+page_jainel/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── main.js
+├── assets/
+│   ├── images/
+│   │   ├── jainel-santana.png
+│   │   └── og-jainel-santana.png
+│   ├── icons/
+│   │   └── favicon.png
+│   └── projects/
+├── robots.txt
+├── sitemap.xml
+└── README.md
+```
 
-## Quick Start
+## Recursos
+
+- HTML semântico com `header`, `nav`, `main`, `section`, `article` e `footer`;
+- metadados de SEO, Open Graph, Twitter Card e dados estruturados `Person`;
+- layout mobile-first com Grid e Flexbox;
+- uma coluna no celular, duas no tablet e até quatro em telas amplas;
+- menu mobile acessível, com suporte à tecla `Escape`;
+- filtros de projetos com estado acessível e anúncio de resultados;
+- animações de entrada progressivas e respeito a `prefers-reduced-motion`;
+- navegação funcional mesmo quando o JavaScript está desativado;
+- estados de `hover`, `focus-visible` e `active`;
+- links externos com abertura segura em nova aba.
+
+## Executar localmente
+
+Por ser um site estático, o `index.html` pode ser aberto diretamente. Para reproduzir o comportamento de um servidor web local:
 
 ```bash
-npm install
-npm run dev
-npm run build
+python3 -m http.server 8000
 ```
 
-This starter does not use `wrangler.jsonc`.
+Depois, acesse `http://localhost:8000`.
 
-## Included Shape
+## Personalizar conteúdo
 
-- edit site code under `app/`
-- `.openai/hosting.json` declares optional Sites D1 and R2 bindings
-- `vite.config.ts` simulates declared bindings for local development
-- `db/schema.ts` starts intentionally empty
-- `examples/d1/` contains an optional D1 example surface
-- `drizzle.config.ts` supports local migration generation when needed
+- textos e projetos: `index.html`;
+- cores, tipografia, espaçamentos e pontos de quebra: variáveis no início de `css/style.css`;
+- menu, filtros, animações e navegação ativa: `js/main.js`;
+- foto de perfil e card de compartilhamento: `assets/images/`.
 
-## Workspace Auth Headers
+Cada projeto usa o atributo `data-categories`. Para adicionar mais de uma categoria, separe os valores por espaço:
 
-OpenAI workspace sites can read the current user's email from
-`oai-authenticated-user-email`.
-
-SIWC-authenticated workspace sites may also receive
-`oai-authenticated-user-full-name` when the user's SIWC profile has a non-empty
-`name` claim. The full-name value is percent-encoded UTF-8 and is accompanied by
-`oai-authenticated-user-full-name-encoding: percent-encoded-utf-8`.
-
-Treat the full name as optional and fall back to email when it is absent:
-
-```tsx
-import { headers } from "next/headers";
-
-export default async function Home() {
-  const requestHeaders = await headers();
-  const email = requestHeaders.get("oai-authenticated-user-email");
-  const encodedFullName = requestHeaders.get("oai-authenticated-user-full-name");
-  const fullName =
-    encodedFullName &&
-    requestHeaders.get("oai-authenticated-user-full-name-encoding") ===
-      "percent-encoded-utf-8"
-      ? decodeURIComponent(encodedFullName)
-      : null;
-
-  const displayName = fullName ?? email;
-  // ...
-}
+```html
+<article class="project-card" data-categories="web dados automacao">
+  <!-- conteúdo do projeto -->
+</article>
 ```
 
-## Optional Dispatch-Owned ChatGPT Sign-In
+## Publicação
 
-Import the ready-to-use helpers from `app/chatgpt-auth.ts` when the site needs
-optional or required ChatGPT sign-in:
+O conteúdo pode ser publicado diretamente no GitHub Pages, Netlify, Vercel ou em qualquer servidor web convencional. Não há comando de compilação.
 
-- Use `getChatGPTUser()` for optional signed-in UI.
-- Use `requireChatGPTUser(returnTo)` for server-rendered pages that should send
-  anonymous visitors through Sign in with ChatGPT.
-- Use `chatGPTSignInPath(returnTo)` and `chatGPTSignOutPath(returnTo)` for
-  browser links or actions.
-- Pass a same-origin relative `returnTo` path for the destination after sign-in
-  or sign-out. The helper validates and safely encodes it.
-- Mark protected pages with `export const dynamic = "force-dynamic"` because
-  they depend on per-request identity headers.
+Os campos `canonical`, `og:url`, `og:image`, o JSON-LD, `robots.txt` e `sitemap.xml` estão configurados para:
 
-Dispatch owns `/signin-with-chatgpt`, `/signout-with-chatgpt`, `/callback`, the
-OAuth cookies, and identity header injection. Do not implement app routes for
-those reserved paths. Routes that do not import and call the helper remain
-anonymous-compatible.
+```text
+https://jainelsantana.github.io/jainelsantana_site/
+```
 
-SIWC establishes identity only; it does not prove workspace membership. Use the
-Sites hosting platform's access policy controls for workspace-wide restrictions,
-or enforce explicit server-side membership or allowlist checks.
-
-Use SIWC for account pages, user-specific dashboards, saved records, and write
-actions tied to the current ChatGPT user. Leave public content anonymous.
-
-## Useful Commands
-
-- `npm run dev`: start local development
-- `npm run build`: verify the vinext build output
-- `npm test`: build the starter and verify its rendered loading skeleton
-- `npm run db:generate`: generate Drizzle migrations after schema changes
-
-## Learn More
-
-- [vinext Documentation](https://github.com/cloudflare/vinext)
-- [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+Se o endereço de publicação mudar, atualize essas referências antes de publicar.
