@@ -69,7 +69,7 @@ O conteúdo pode ser publicado diretamente no GitHub Pages, Netlify, Vercel ou e
 Os campos `canonical`, `og:url`, `og:image`, o JSON-LD, `robots.txt` e `sitemap.xml` estão configurados para:
 
 ```text
-https://jainelsantana.github.io/jainelsantana_site/
+https://jainelsantana.github.io/jainelsantana/
 ```
 
 Se o endereço de publicação mudar, atualize essas referências antes de publicar.
