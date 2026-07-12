@@ -30,6 +30,7 @@ page_jainel/
 - layout mobile-first com Grid e Flexbox;
 - uma coluna no celular, duas no tablet e até quatro em telas amplas;
 - menu mobile acessível, com suporte à tecla `Escape`;
+- modo claro e escuro com preferência persistida e respeito ao tema do sistema;
 - filtros de projetos com estado acessível e anúncio de resultados;
 - animações de entrada progressivas e respeito a `prefers-reduced-motion`;
 - navegação funcional mesmo quando o JavaScript está desativado;
@@ -50,7 +51,7 @@ Depois, acesse `http://localhost:8000`.
 
 - textos e projetos: `index.html`;
 - cores, tipografia, espaçamentos e pontos de quebra: variáveis no início de `css/style.css`;
-- menu, filtros, animações e navegação ativa: `js/main.js`;
+- tema, menu, filtros, animações e navegação ativa: `js/main.js`;
 - foto de perfil e card de compartilhamento: `assets/images/`.
 
 Cada projeto usa o atributo `data-categories`. Para adicionar mais de uma categoria, separe os valores por espaço:

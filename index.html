@@ -10,11 +10,12 @@
       content="Portfólio de Jainel Santana: projetos de dados, automação, processos e produtos digitais pensados para resolver problemas reais."
     >
     <meta name="author" content="Jainel Santana">
-    <meta name="theme-color" content="#f6f6f3">
-    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#f6f6f3" data-theme-color>
+    <meta name="color-scheme" content="light dark">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://jainelsantana.github.io/jainelsantana_site/">
     <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="assets/icons/favicon.png">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
@@ -51,8 +52,8 @@
       content="Jainel Santana — Dados, automação e produtos digitais."
     >
 
+    <script src="js/main.js"></script>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js" defer></script>
 
     <script type="application/ld+json">
       {
@@ -85,19 +86,33 @@
           <span aria-hidden="true">JS</span><span class="brand-dot" aria-hidden="true">.</span>
         </a>
 
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="primary-navigation"
-          aria-label="Abrir menu"
-          data-menu-toggle
-        >
-          <span class="menu-toggle-lines" aria-hidden="true">
-            <span></span>
-            <span></span>
-          </span>
-        </button>
+        <div class="header-controls">
+          <button
+            class="theme-toggle"
+            type="button"
+            aria-label="Modo escuro"
+            aria-pressed="false"
+            title="Alternar tema"
+            data-theme-toggle
+          >
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">☼</span>
+          </button>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+            aria-label="Abrir menu"
+            data-menu-toggle
+          >
+            <span class="menu-toggle-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
 
         <nav class="site-nav" id="primary-navigation" aria-label="Navegação principal" data-navigation>
           <ul class="nav-list">
@@ -112,6 +127,24 @@
 
     <main id="conteudo" tabindex="-1">
       <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-video-bg" aria-hidden="true">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="assets/images/hero-fallback.jpg"
+            tabindex="-1"
+            data-hero-video
+          >
+            <source src="assets/videos/hero-bg.webm" type="video/webm">
+            <source src="assets/videos/hero-bg.mp4" type="video/mp4">
+          </video>
+          <div class="hero-overlay"></div>
+        </div>
+
         <div class="container hero-grid">
           <div class="hero-content reveal">
             <p class="eyebrow">Dados <span aria-hidden="true">·</span> Processos <span aria-hidden="true">·</span> Tecnologia</p>
