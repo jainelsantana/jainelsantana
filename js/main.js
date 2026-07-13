@@ -5,9 +5,15 @@ root.classList.remove("no-js");
 root.classList.add("js");
 
 const THEME_STORAGE_KEY = "jps-theme";
+const THEME_PREFERENCES = ["system", "light", "dark"];
 const THEME_COLORS = {
   light: "#f6f6f3",
   dark: "#0b0c0f",
+};
+const THEME_LABELS = {
+  light: "Claro",
+  dark: "Escuro",
+  system: "Sistema",
 };
 
 const darkThemeQuery =
@@ -16,11 +22,12 @@ const darkThemeQuery =
     : null;
 
 const isValidTheme = (value) => value === "light" || value === "dark";
+const isValidThemePreference = (value) => THEME_PREFERENCES.includes(value);
 
 const readStoredTheme = () => {
   try {
     const value = window.localStorage.getItem(THEME_STORAGE_KEY);
-    return isValidTheme(value) ? value : null;
+    return isValidThemePreference(value) ? value : null;
   } catch {
     return null;
   }
@@ -37,10 +44,21 @@ const storeTheme = (theme) => {
 let themePreference = readStoredTheme();
 let activeTheme = "light";
 
-const resolveTheme = () => themePreference || (darkThemeQuery?.matches ? "dark" : "light");
+const getThemePreference = () => themePreference || "system";
+const resolveTheme = () => {
+  const preference = getThemePreference();
+  return preference === "system" ? (darkThemeQuery?.matches ? "dark" : "light") : preference;
+};
+
+const getNextThemePreference = (preference) => {
+  const currentIndex = THEME_PREFERENCES.indexOf(preference);
+  return THEME_PREFERENCES[(currentIndex + 1) % THEME_PREFERENCES.length];
+};
 
 const applyTheme = (theme) => {
   const nextTheme = isValidTheme(theme) ? theme : "light";
+  const preference = getThemePreference();
+  const nextPreference = getNextThemePreference(preference);
   const themeToggle = document.querySelector("[data-theme-toggle]");
   const themeColorMeta = document.querySelector("[data-theme-color]");
 
@@ -49,7 +67,12 @@ const applyTheme = (theme) => {
   root.style.colorScheme = nextTheme;
 
   if (themeToggle) {
-    themeToggle.setAttribute("aria-pressed", String(nextTheme === "dark"));
+    themeToggle.dataset.currentPref = preference;
+    themeToggle.setAttribute(
+      "aria-label",
+      `Tema atual: ${THEME_LABELS[preference]}. Alterar para ${THEME_LABELS[nextPreference]}.`,
+    );
+    themeToggle.title = `Tema: ${THEME_LABELS[preference]}`;
   }
 
   if (themeColorMeta) {
@@ -60,7 +83,7 @@ const applyTheme = (theme) => {
 applyTheme(resolveTheme());
 
 const handleSystemThemeChange = () => {
-  if (!themePreference) applyTheme(resolveTheme());
+  if (getThemePreference() === "system") applyTheme(resolveTheme());
 };
 
 if (darkThemeQuery) {
@@ -80,6 +103,7 @@ window.addEventListener("storage", (event) => {
 
 const initializePage = () => {
   const header = document.querySelector("[data-header]");
+  const brand = document.querySelector(".brand");
   const menuToggle = document.querySelector("[data-menu-toggle]");
   const navigation = document.querySelector("[data-navigation]");
   const themeToggle = document.querySelector("[data-theme-toggle]");
@@ -88,11 +112,11 @@ const initializePage = () => {
   applyTheme(activeTheme);
 
   themeToggle?.addEventListener("click", () => {
-    const nextTheme = activeTheme === "dark" ? "light" : "dark";
+    const nextThemePreference = getNextThemePreference(getThemePreference());
 
-    themePreference = nextTheme;
-    storeTheme(nextTheme);
-    applyTheme(nextTheme);
+    themePreference = nextThemePreference;
+    storeTheme(nextThemePreference);
+    applyTheme(resolveTheme());
   });
 
   const setMenuState = (isOpen, shouldReturnFocus = false) => {
@@ -143,6 +167,8 @@ const initializePage = () => {
       desktopQuery.addListener(closeMenuOnDesktop);
     }
   }
+
+  brand?.addEventListener("click", () => setMenuState(false));
 
   if (header) {
     let ticking = false;
@@ -259,43 +285,6 @@ const initializePage = () => {
   const currentYear = document.querySelector("[data-current-year]");
   if (currentYear) currentYear.textContent = new Date().getFullYear();
 
-  // ── Hero Video ──
-  const heroVideo = document.querySelector("[data-hero-video]");
-  if (heroVideo) {
-    const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
-
-    const handleVideoMotion = (shouldReduce) => {
-      if (shouldReduce) {
-        heroVideo.pause();
-        heroVideo.classList.add("is-loaded");
-      } else {
-        heroVideo.play().catch(() => {
-          // Autoplay blocked — show poster
-          heroVideo.classList.add("is-loaded");
-        });
-      }
-    };
-
-    if (heroVideo.readyState >= 3) {
-      heroVideo.classList.add("is-loaded");
-    } else {
-      heroVideo.addEventListener(
-        "canplaythrough",
-        () => {
-          window.requestAnimationFrame(() => heroVideo.classList.add("is-loaded"));
-        },
-        { once: true },
-      );
-    }
-
-    handleVideoMotion(reducedMotionQuery.matches);
-
-    if (typeof reducedMotionQuery.addEventListener === "function") {
-      reducedMotionQuery.addEventListener("change", (event) => {
-        handleVideoMotion(event.matches);
-      });
-    }
-  }
 };
 
 if (document.readyState === "loading") {
