@@ -30,7 +30,7 @@ page_jainel/
 - layout mobile-first com Grid e Flexbox;
 - uma coluna no celular, duas no tablet e até quatro em telas amplas;
 - menu mobile acessível, com suporte à tecla `Escape`;
-- modo claro e escuro com preferência persistida e respeito ao tema do sistema;
+- seletor entre modo claro, escuro e tema do sistema, com preferência persistida;
 - filtros de projetos com estado acessível e anúncio de resultados;
 - animações de entrada progressivas e respeito a `prefers-reduced-motion`;
 - navegação funcional mesmo quando o JavaScript está desativado;
