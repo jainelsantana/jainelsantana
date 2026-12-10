@@ -60,16 +60,16 @@ class JainelSantana:
 ## 📈 Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jainelsantana&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&rank_icon=github" alt="Estatísticas do GitHub">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainelsantana&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=6" alt="Linguagens mais usadas">
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contribuições ao longo do tempo">
+</p>
+
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas do GitHub">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens mais usadas">
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=jainelsantana&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jainelsantana&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividade">
 </p>
 
 ---
@@ -99,17 +99,29 @@ class JainelSantana:
       <sub>🔒 Repositório privado · em uso na empresa</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💳 <a href="https://github.com/jainelsantana/ofxconvert">OFXConvert</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Dados-0072FF?style=flat-square" alt="Dados">
+        <img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o-6F42C1?style=flat-square" alt="Automação">
+        <img src="https://img.shields.io/badge/Open%20source-2EA44F?style=flat-square" alt="Open source">
+      </p>
+      <p>Utilitário que organiza a conversão de extratos financeiros em um fluxo simples, direto e orientado à produtividade.</p>
+      <sub>🌐 <a href="https://github.com/jainelsantana/ofxconvert">Ver repositório</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/jainelsantana/leitura_br">Leitura BR</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Web-0072FF?style=flat-square" alt="Web">
+        <img src="https://img.shields.io/badge/Literatura%20brasileira-F97316?style=flat-square" alt="Literatura brasileira">
+        <img src="https://img.shields.io/badge/Open%20source-2EA44F?style=flat-square" alt="Open source">
+      </p>
+      <p>Aplicação web para consultar informações sobre autores importantes da literatura brasileira de forma rápida e acessível.</p>
+      <sub>🌐 <a href="https://github.com/jainelsantana/leitura_br">Ver repositório</a></sub>
+    </td>
+  </tr>
 </table>
-
-<p align="center">
-  <a href="https://github.com/jainelsantana/ofxconvert">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainelsantana&repo=ofxconvert&theme=tokyonight&hide_border=true&locale=pt-br" alt="OFXConvert">
-  </a>
-  <a href="https://github.com/jainelsantana/leitura_br">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainelsantana&repo=leitura_br&theme=tokyonight&hide_border=true&locale=pt-br" alt="Leitura BR">
-  </a>
-</p>
-
 
 ---
 
