@@ -76,6 +76,31 @@ class JainelSantana:
 
 ## 🚀 Projetos em destaque
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛒 Ora Compras</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Em%20produ%C3%A7%C3%A3o-2EA44F?style=flat-square" alt="Em produção">
+        <img src="https://img.shields.io/badge/NF--e-0072FF?style=flat-square" alt="NF-e">
+        <img src="https://img.shields.io/badge/Integra%C3%A7%C3%A3o%20SIEG-6F42C1?style=flat-square" alt="Integração SIEG">
+      </p>
+      <p>Sistema de compras que organiza todo o processo de aquisição e cria o fluxo para vendas. Busca a NF-e pelo número da nota e carrega o XML automaticamente via integração com o SIEG.</p>
+      <sub>🔒 Repositório privado · em uso na empresa</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤝 FeedRH</h3>
+      <p>
+        <img src="https://img.shields.io/badge/Em%20produ%C3%A7%C3%A3o-2EA44F?style=flat-square" alt="Em produção">
+        <img src="https://img.shields.io/badge/IA%20aplicada-412991?style=flat-square" alt="IA aplicada">
+        <img src="https://img.shields.io/badge/Recrutamento-F97316?style=flat-square" alt="Recrutamento">
+      </p>
+      <p>Sistema de RH e recrutamento com IA: gerencia requisições de vagas, decisões e todas as etapas do funil seletivo em uma experiência centralizada.</p>
+      <sub>🔒 Repositório privado · em uso na empresa</sub>
+    </td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://github.com/jainelsantana/ofxconvert">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainelsantana&repo=ofxconvert&theme=tokyonight&hide_border=true&locale=pt-br" alt="OFXConvert">
@@ -85,11 +110,6 @@ class JainelSantana:
   </a>
 </p>
 
-| Projeto | O que faz |
-| --- | --- |
-| **OFXConvert** | Converte extratos financeiros em um fluxo simples e direto |
-| **Leitura BR** | Consulta rápida sobre autores da literatura brasileira |
-| **FeedRH** *(privado)* | Gestão de requisições de vagas e etapas do funil seletivo |
 
 ---
 
