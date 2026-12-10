@@ -1,75 +1,109 @@
-# Portfólio — Jainel Santana
+<!-- Cabeçalho animado -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:0072FF&height=220&section=header&text=Jainel%20Santana&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Dados%20%C2%B7%20Processos%20%C2%B7%20Tecnologia&descAlignY=56&descSize=20" alt="Jainel Santana" width="100%">
+</p>
 
-Página pessoal estática, responsiva e acessível, criada com HTML5, CSS3 e JavaScript puro. O projeto não usa frameworks, backend, banco de dados, gerenciador de pacotes ou etapa de build.
+<!-- Texto digitando -->
+<p align="center">
+  <a href="https://jainelsantana.github.io/jainelsantana/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=0094FF&center=true&vCenter=true&width=640&lines=Ol%C3%A1%2C+eu+sou+o+Jainel+%F0%9F%91%8B;Desenvolvedor+Full+Stack+J%C3%BAnior;Python+%2B+FastAPI+%E2%9A%A1;Dados%2C+automa%C3%A7%C3%A3o+e+produtos+web;Teresina+-+PI+%F0%9F%87%A7%F0%9F%87%B7" alt="Texto animado">
+  </a>
+</p>
 
-## Estrutura
+<p align="center">
+  <a href="https://www.linkedin.com/in/jainelsantana/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://jainelsantana.github.io/jainelsantana/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-0072FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
+  <img src="https://komarev.com/ghpvc/?username=jainelsantana&label=Visitas&color=0072ff&style=for-the-badge" alt="Visitas ao perfil">
+</p>
 
-```text
-page_jainel/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── main.js
-├── assets/
-│   ├── images/
-│   │   ├── jainel-santana.png
-│   │   └── og-jainel-santana.png
-│   ├── icons/
-│   │   └── favicon.png
-│   └── projects/
-├── robots.txt
-├── sitemap.xml
-└── README.md
+---
+
+## 🧑‍💻 Sobre mim
+
+```python
+class JainelSantana:
+    local         = "Teresina - PI 🇧🇷"
+    papel         = "Desenvolvedor Full Stack Júnior · Analista de Dados"
+    formacao      = "Sistemas de Informação"
+    stack         = ["Python", "FastAPI", "SQL", "JavaScript", "Power BI"]
+    gosto_de      = ["APIs", "automação de processos", "dashboards", "produtos web"]
+    certificacoes = ["AI Foundations — OpenAI", "AI Fluency — Anthropic"]
+
+    def missao(self):
+        return "Transformar processos complexos em soluções simples, úteis e bem construídas."
 ```
 
-## Recursos
+- 🔭 Hoje construo **sistemas web e APIs** com Python + FastAPI e atuo como **freelancer full stack**
+- 📊 Venho da análise de dados em tempo real de operação — indicadores, filas e dimensionamento de equipe
+- 🤖 Uso **IA aplicada** para automatizar rotinas e acelerar entregas
+- 📫 Fale comigo pelo [LinkedIn](https://www.linkedin.com/in/jainelsantana/)
 
-- HTML semântico com `header`, `nav`, `main`, `section`, `article` e `footer`;
-- metadados de SEO, Open Graph, Twitter Card e dados estruturados `Person`;
-- layout mobile-first com Grid e Flexbox;
-- uma coluna no celular, duas no tablet e até quatro em telas amplas;
-- menu mobile acessível, com suporte à tecla `Escape`;
-- seletor entre modo claro, escuro e tema do sistema, com preferência persistida;
-- filtros de projetos com estado acessível e anúncio de resultados;
-- animações de entrada progressivas e respeito a `prefers-reduced-motion`;
-- navegação funcional mesmo quando o JavaScript está desativado;
-- estados de `hover`, `focus-visible` e `active`;
-- links externos com abertura segura em nova aba.
+---
 
-## Executar localmente
+## 🛠️ Tecnologias
 
-Por ser um site estático, o `index.html` pode ser aberto diretamente. Para reproduzir o comportamento de um servidor web local:
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=py,fastapi,js,html,css,git,github,vscode&perline=8" alt="Python, FastAPI, JavaScript, HTML, CSS, Git, GitHub, VS Code">
+  </a>
+</p>
 
-```bash
-python3 -m http.server 8000
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/IA%20aplicada-412991?style=for-the-badge&logo=openai&logoColor=white" alt="IA aplicada">
+</p>
 
-Depois, acesse `http://localhost:8000`.
+---
 
-## Personalizar conteúdo
+## 📈 Estatísticas
 
-- textos e projetos: `index.html`;
-- cores, tipografia, espaçamentos e pontos de quebra: variáveis no início de `css/style.css`;
-- tema, menu, filtros, animações e navegação ativa: `js/main.js`;
-- foto de perfil e card de compartilhamento: `assets/images/`.
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jainelsantana&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&rank_icon=github" alt="Estatísticas do GitHub">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainelsantana&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=6" alt="Linguagens mais usadas">
+</p>
 
-Cada projeto usa o atributo `data-categories`. Para adicionar mais de uma categoria, separe os valores por espaço:
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jainelsantana&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições">
+</p>
 
-```html
-<article class="project-card" data-categories="web dados automacao">
-  <!-- conteúdo do projeto -->
-</article>
-```
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jainelsantana&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de atividade">
+</p>
 
-## Publicação
+---
 
-O conteúdo pode ser publicado diretamente no GitHub Pages, Netlify, Vercel ou em qualquer servidor web convencional. Não há comando de compilação.
+## 🚀 Projetos em destaque
 
-Os campos `canonical`, `og:url`, `og:image`, o JSON-LD, `robots.txt` e `sitemap.xml` estão configurados para:
+<p align="center">
+  <a href="https://github.com/jainelsantana/ofxconvert">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainelsantana&repo=ofxconvert&theme=tokyonight&hide_border=true&locale=pt-br" alt="OFXConvert">
+  </a>
+  <a href="https://github.com/jainelsantana/leitura_br">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jainelsantana&repo=leitura_br&theme=tokyonight&hide_border=true&locale=pt-br" alt="Leitura BR">
+  </a>
+</p>
 
-```text
-https://jainelsantana.github.io/jainelsantana/
-```
+| Projeto | O que faz |
+| --- | --- |
+| **OFXConvert** | Converte extratos financeiros em um fluxo simples e direto |
+| **Leitura BR** | Consulta rápida sobre autores da literatura brasileira |
+| **FeedRH** *(privado)* | Gestão de requisições de vagas e etapas do funil seletivo |
 
-Se o endereço de publicação mudar, atualize essas referências antes de publicar.
+---
+
+## 🐍 Minhas contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jainelsantana/jainelsantana/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jainelsantana/jainelsantana/output/github-snake.svg">
+    <img alt="Cobrinha comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/jainelsantana/jainelsantana/output/github-snake.svg">
+  </picture>
+</p>
+
+<!-- Rodapé animado -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00C6FF&height=120&section=footer&animation=twinkling" alt="" width="100%">
+</p>
